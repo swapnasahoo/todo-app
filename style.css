@@ -108,3 +108,81 @@ header input {
   background-color: transparent;
   border: none;
 }
+
+@media (max-width: 700px) {
+  body {
+    padding: 4em;
+  }
+
+  header input {
+    width: 400px;
+  }
+
+  .todo-container {
+    width: 400px;
+  }
+}
+
+@media (max-width: 588px) {
+  body {
+    padding: 2em;
+  }
+
+  header h1 {
+    font-size: 38px;
+  }
+
+  header input {
+    width: 300px;
+  }
+
+  .todo-container {
+    width: 300px;
+  }
+
+  .todo-checkmark {
+    height: 25px;
+    width: 25px;
+  }
+
+  .todo-container p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 425px) {
+  header input {
+    width: 250px;
+  }
+
+  .todo-container {
+    width: 250px;
+  }
+
+  .todo-checkmark {
+    height: 20px;
+    width: 20px;
+  }
+
+  .todo-container p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 375px) {
+  header input {
+    font-size: 14px;
+    width: 200px;
+  }
+
+  .todo-container {
+    width: 250px;
+  }
+
+  .todo-add-btn {
+    margin-left: -3.5rem;
+    font-size: 14px;
+    height: 45px;
+    padding: 4px 8px;
+  }
+}
