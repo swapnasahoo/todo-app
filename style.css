@@ -66,14 +66,17 @@ header input {
   gap: 0.625rem;
   width: 450px;
   padding: 0.625rem 1rem;
-  border-radius: 8px;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
 }
 
 .todo-container p {
+  font-size: 1.125rem;
   margin-right: auto;
+  transition: 200ms all ease-in-out;
 }
 
-.todo-container button {
+.todo-checkmark {
   width: 28px;
   height: 28px;
   border-radius: 50%;
@@ -83,19 +86,25 @@ header input {
   justify-content: center;
   align-items: center;
   cursor: pointer;
+  transition: 200ms all ease-in-out;
 }
 
-.todo-container button svg {
+.todo-checkmark svg {
   display: none;
   fill: black;
 }
 
-.delete-btn {
+.delete-icon {
   fill: var(--secondary-color);
   cursor: pointer;
   transition: 200ms all ease-in-out;
 }
 
-.delete-btn:hover {
+.delete-icon:hover {
   fill: red;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: none;
 }
